@@ -81,7 +81,7 @@ Toxicology-to-MDI
 ^^^^^^^^^^^^^^^^^
 The Toxicology-to-MDI workflow covers data exchange between a forensic toxicology laboratory information management system (LIMS) to an MDI case management system (CMS). In the MDI FHIR IG, this workflow is supported by Toxicology-to-MDI profiles. The MDI FHIR IG only defines the delivery of a toxicology lab report from a LIMS to a CMS, and does not cover the initial order request. Unlike the other use cases, this workflow relies on a FHIR message Bundle, matching traditional HL7v2 style messaging workflows more closely.
 
-Raven users can validate Toxicology-to-MDI FHIR profiles, including complete message Bundles messages. Users can import data into the Raven FHIR Server and then browse it in the Raven Record Viewer, including with the FHIR Explorer. 
+Raven users can validate Toxicology-to-MDI FHIR profiles, including complete message Bundles. Users can import data into the Raven FHIR Server and then browse it in the Raven Record Viewer, including with the FHIR Explorer. 
 
 For more information on the Toxicology use case, please see:
 `Transmission of Forensic Toxicology Diagnostic Findings from LIMS to MDI CMS <https://hl7.org/fhir/us/mdi/mdi_use_cases.html#transmission-of-forensic-toxicology-diagnostic-findings-from-lims-to-mdi-cms>`__

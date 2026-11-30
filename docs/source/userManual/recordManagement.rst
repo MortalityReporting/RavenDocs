@@ -21,7 +21,7 @@ JSON MDI FHIR Bundles
 ^^^^^^^^^^^^^^^^^^^^^
 Users may also import previously generated FHIR JSON Bundles through the Record Import feature. Users who have already begun implementing FHIR in their own systems can import previously generated JSON Bundles and use them with other Raven features.
 
-For HL7 Connectathon or other testing events, participants may be given test case data from which they generate a record. After generating the record from their own systems, participants compare it with a known-valid example in the Raven Record Comparison tool.Please see ":ref:`validation-comparison`" for more information.
+For HL7 Connectathon or other testing events, participants may be given test case data from which they generate a record. After generating the record from their own systems, participants compare it with a known-valid example in the Raven Record Comparison tool. Please see ":ref:`validation-comparison`" for more information.
 
 Instructions
 ^^^^^^^^^^^^
@@ -34,7 +34,7 @@ Start by selecting "Import" on the left nav menu. When on the Record Import scre
 
 JSON Import
 +++++++++++
-For the JSON import option, you must provide an MDI FHIR IG Document or Message Bundle for one of the supported MDI FHIR IG use cases/workflows. You may select a local file to load (with an extension of .json) or paste your JSON directly in to the provided input area. User provided JSON must complete validation before it will be loaded into the Raven FHIR Server. Once you have provided your FHIR Bundle, you may select "Validate Record" to start the validation process.
+For the JSON import option, you must provide an MDI FHIR IG Document or Message Bundle for one of the supported MDI FHIR IG use cases/workflows. You may select a local file to load (with an extension of .json) or paste your JSON directly into the provided input area. User-provided JSON must pass validation before it can be loaded into the Raven FHIR Server. Once you have provided your FHIR Bundle, you may select "Validate Record" to start the validation process.
 
 .. image::
    ../images/record-import/import_2026_2.png
@@ -44,7 +44,7 @@ Once the validation is complete, the results will be provided below the JSON inp
 
 Template (XLSX/CSV) Import
 ++++++++++++++++++++++++++
-When importing via spreadsheet template, users should first download the provided sheets in their preferred format. The download list can be found in the right-hand column of the Recort Import feature as shown below.
+When importing via spreadsheet template, users should first download the provided sheets in their preferred format. The download list can be found in the right-hand column of the Record Import feature as shown below.
 
 .. image::
    ../images/record-import/import_2026_3.png
@@ -72,11 +72,11 @@ Once you have completed filling out the template, select “Browse for Import Sp
    ../images/record-import/import_2026_4.png
    :alt: The submission step for Import Templates showing the browse and submit buttons.
 
-Once your file is submitted successfully, a report is displayed documenting what values were mapped to which fields. One record is displayed at a time, and records may be selected in the left column by decdent name. Users may also select to view the generated FHIR Bundle by selecting "MDI FHIR Bundle" in the right-hand mapping column.
+Once your file is submitted successfully, a report is displayed documenting what values were mapped to which fields. One record is displayed at a time, and records may be selected in the left column by decedent name. Users may also select to view the generated FHIR Bundle by selecting "MDI FHIR Bundle" in the right-hand mapping column.
 
 .. image:: 
    ../images/record-import/import_2026_5.png
-   :alt: The submission step for Import Templates showing the browse and submit buttons.
+   :alt: The submission step for Import Templates showing results.
 
 
 Record Viewer
@@ -91,4 +91,4 @@ tool to better understand the data structures.
   
 The Record Viewer also features a FHIR Resource Explorer, which allows users to select a field and see the underlying FHIR Resource structure containing the related data. The FHIR Resource Explorer can be toggled between JSON and XML formats, as well as a human-readable “narrative view” when the narrative field is provided in the FHIR Resource.
 
-The FHIR Explorer will default to showing the entire FHIR Document or Message bundle. When an individual field is selected, users may return to the Bundle by clicking on the case header at the top of the viewer.
+The FHIR Explorer will default to showing the entire FHIR Document or Message Bundle. When an individual field is selected, users may return to the Bundle by clicking on the case header at the top of the viewer.

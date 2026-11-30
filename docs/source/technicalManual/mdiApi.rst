@@ -403,7 +403,7 @@ Example of manner-of-death parameter
    }
 
 If ``id`` is provided within URL path (e.g., /Composition/``id``/$document), then the output response 
-should be an MDI document bundle as there will be only one or zero result.
+should be an MDI Document Bundle as there will be only one or zero result.
 
 If *id* or *search paraemters* is provided in the URL parameter (e.g. [base]/Composition?name=value) 
 or Parameters resource in the payload, then the output response should be a *searchset* Bundle resource 
@@ -556,11 +556,11 @@ Input/Output Parameters
 +------------------------+-------------+-----------------------------+--------------------------------------+
 | tracking-number        | 1..1        | token                       | EDRS file number (system|value)      |
 +------------------------+-------------+-----------------------------+--------------------------------------+
-| mdi-document           | 1..1        | Bundle                      | MDI document bundle. The             |
+| mdi-document           | 1..1        | Bundle                      | MDI Document Bundle. The             |
 |                        |             |                             | “mdi-document” is a reserved         |
 |                        |             |                             | keyword. This should only be used    |
-|                        |             |                             | for the MDI-and-EDRS profile         |
-|                        |             |                             | bundle document.                     |
+|                        |             |                             | for the MDI-and-EDRS Document        |
+|                        |             |                             | Bundle profile.                      |
 +------------------------+-------------+-----------------------------+--------------------------------------+
 | warning                | 0..1        | OperationOutcome            | Informational OperationOutcome       |
 |                        |             |                             | (For response ONLY)                  |
@@ -644,7 +644,7 @@ Ex. **Response** if the operation was successful, and EDRS wanted to respond wit
          {
             "name": "mdi-document",
             "resource": {
-               "MDI document bundle": "is placed here"
+               "MDI Document Bundle": "is placed here"
             }
          },
          {
@@ -686,6 +686,6 @@ it may be necessary to handle the target endpoint differently, given that the FH
 actual target. If this direction is deemed appropriate, the FHIR `process-message` operation 
 (https://hl7.org/fhir/R4/messageheader-operation-process-message.html) can be employed.
 
-If the decision is to utilize the `process-message` operation, the payload should take the form of a bundle, 
+If the decision is to utilize the `process-message` operation, the payload should take the form of a Bundle, 
 with the initial entry being a `MessageHeader` resource. Subsequent to this entry, parameters must be present, 
 adhering to the specifications outlined in the Update API.

@@ -18,7 +18,7 @@ Some testing requirements are supported by other Raven features, such as the FHI
 
 Workflows/Use Cases
 -------------------
-WWhen users open the Workflow Simulator, Raven displays a list of implemented workflows for them to select. Once selected, the workflow will be loaded, presented as a step by step process in Raven.
+When users open the Workflow Simulator, Raven displays a list of implemented workflows for them to select. Once selected, the workflow will be loaded, presented as a step by step process in Raven.
 
 .. image:: 
    ../images/workflow-simulator/workflow-list.png
@@ -34,7 +34,7 @@ The Search EDRS workflow simulates connecting to an EDRS server from a CME CMS c
 
 Step 1 - Import/Select Record (Optional)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The first step of the Search EDRS workflow allows the user to select an MDI to EDRS Document from the Raven FHIR Server to use to auto populate search parameters with the values from the record. Users may also import a record into the workflow as an MDI to EDRS Document Bundle in the FHIR JSON format. This step is entirely optional, and if a user wishes to proceed without a case select they can manually input all search parameters required.
+The first step of the Search EDRS workflow allows the user to select an MDI to EDRS Document from the Raven FHIR Server to use to autopopulate search parameters with the values from the record. Users may also import a record into the workflow as an MDI to EDRS Document Bundle in the FHIR JSON format. This step is entirely optional, and if a user wishes to proceed without a case select they can manually input all search parameters required.
 
 .. image:: 
    ../images/workflow-simulator/search-edrs-step1a.png
@@ -61,13 +61,13 @@ Users may select between a pre-registered Endpoint or a Custom Endpoint. Pre-reg
 
 Step 3 - Search EDRS (API Interaction)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-The final step of the Search EDRS workflow is the execution of search parameters against the identified EDRS endpoint. The potential parameter fields are data driven and autopopulate based on the FHIR MDI Implementation Guide "MDI Documents" Operation Definition. Users may select any number of parameter fields they wish to use. If a record was selected or imported during step 1, the parameters will attempt to have their values automatically populated. As the user enters data or modifies the parameter fields, an example of the FHIR Parameters resource is shown for demonstration purposes which matches the current state of the parameters HTML form. This allows users building reference implementations a model to which they can refer in their own development, tying a standard HTML style form to the underlying FHIR resource it will produce. When satisified with their search parameters, users may connect to the EDRS and attempt to find matching records.
+The final step of the Search EDRS workflow is the execution of search parameters against the identified EDRS endpoint. The potential parameter fields are data driven and autopopulate based on the FHIR MDI Implementation Guide "MDI Documents" Operation Definition. Users may select any number of parameter fields they wish to use. If a record was selected or imported during step 1, the parameters will attempt to have their values automatically populated. As the user enters data or modifies the parameter fields, an example of the FHIR Parameters resource is shown for demonstration purposes which matches the current state of the parameters HTML form. This allows users building reference implementations a model to which they can refer in their own development, tying a standard HTML style form to the underlying FHIR resource it will produce. When satisfied with their search parameters, users may connect to the EDRS and attempt to find matching records.
 
 .. image:: 
    ../images/workflow-simulator/search-edrs-step3a.png
    :alt: Search EDRS Parameters
 
-If records are identified on the EDRS, the results are shown below the parameters. Users can view the results as either a human-readable table summarizing the matching records or as a raw FHIR search set bundle. The HTTP Request and Response tabs display the headers in the HTTP call to the EDRS. In the summary table under the default Results tab, a record may be selected to load detailed case information.
+If records are identified on the EDRS, the results are shown below the parameters. Users can view the results as either a human-readable table summarizing the matching records or as a raw FHIR searchset Bundle. The HTTP Request and Response tabs display the headers in the HTTP call to the EDRS. In the summary table under the default Results tab, a record may be selected to load detailed case information.
 
 .. image:: 
    ../images/workflow-simulator/search-edrs-step3b.png
@@ -92,4 +92,4 @@ The Cremation Clearance Request Submission (CCRS) module allows Raven to be used
 
 Toxicology Record Submission
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-The Toxicology Record Submission workflow simulation demonstrates the transfer of a toxicology report from a Laboratory Information Management System (LIMS) to a Coroner & Medical Examiner's Case Management System (CMS). In this simulation, the user provides the CMS toxicology receiving API endpoint URL, user credentials, and any required headers. 
+The Toxicology Record Submission workflow simulation demonstrates the transfer of a toxicology report from a Laboratory Information Management System (LIMS) to a Coroner/Medical Examiner's Case Management System (CMS). In this simulation, the user provides the CMS toxicology receiving API endpoint URL, user credentials, and any required headers. 

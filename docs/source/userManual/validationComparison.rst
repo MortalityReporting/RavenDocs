@@ -10,7 +10,7 @@ The Raven MDI FHIR Validator feature is a wrapper for the official FHIR validati
 
 The MDI FHIR Validator is available as a standalone feature in the left navigation menu and is also embedded in features such as JSON Record Import and Testing Event Management.
 
-The MDI FHIR Validator allows users to submit a JSON or XML FHIR Resource, and validate against a specific IG version. Both FHIR Bundles and individual Resources are supported. While the official FHIR Validator interface supports this directrly, the MDI FHIR Validator wrapper streamlines the process for the MDI domain and makes all relevant IGs available without users being required to manage the FHIR artifacts.
+The MDI FHIR Validator allows users to submit a JSON or XML FHIR Resource, and validate against a specific IG version. Both FHIR Bundles and individual Resources are supported. While the official FHIR Validator interface supports this directly, the MDI FHIR Validator wrapper streamlines the process for the MDI domain and makes all relevant IGs available without users being required to manage the FHIR artifacts.
 
 .. image:: ../images/validator/validator_2026_1.png
    :alt: Raven Record Validator Format, IG, and Version selection.
@@ -28,7 +28,7 @@ Users may toggle the type of results reported. Errors should be resolved wheneve
 
 The validation results can be exported by clicking the "Export Results" button. This provides a ZIP file which contains the submitted resource, the validation report as a PDF, and a README file with more information on reading the report.
 
-For some testng events, the valdiation report may be submitted as evidence of successful FHIR data testing. For more information, see :ref:`event-management`.
+For some testing events, the validation report may be submitted as evidence of successful FHIR data testing. For more information, see :ref:`event-management`.
 
 Record Comparison
 -----------------
@@ -37,7 +37,7 @@ The Record Comparison Tool is a feature to compare user generated test records w
 .. image:: ../images/comparison/comparison_2026_1.png
    :alt: Raven Record Comparison.
 
-Users participating in Test Events may be provided with a set of test cases for which they can attempt to generate MDI FHIR IG MDI-and-EDRS Bundles, and then use the comparison tool to be provided a side by side comparison of the known-valid versions.
+Users participating in Test Events may be provided with a set of test cases for which they can attempt to generate MDI FHIR IG MDI-and-EDRS Bundles, and then use the comparison tool to be provided a side-by-side comparison of the known-valid versions.
 
 .. image:: ../images/comparison/comparison_2026_2.png
    :alt: Raven Record Comparison Results.
