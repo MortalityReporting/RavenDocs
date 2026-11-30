@@ -35,7 +35,7 @@ To register for an event, find it in the event list and select the "Register for
 
 Completing Events
 ~~~~~~~~~~~~~~~~~
-Once the user is registered in one or more events, the event scenarios may be completed by going into the "Testing Events" option in the left navigation menu.
+Once the user is registered in one or more events, the event scenarios may be completed by going into the "My Events" option in the left navigation menu.
 
 .. image:: ../images/event-manager/event-manager_2026_2.png
    :alt: Raven Event Manager - Active Events

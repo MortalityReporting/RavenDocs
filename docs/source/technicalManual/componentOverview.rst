@@ -54,3 +54,9 @@ The Raven Import API provides a backend service to import test cases from XLSX s
 Validation Service
 ------------------
 The Validation Service is a web API which wraps the HL7 command line FHIR validation tool. The Raven Dashboard allows users to post a FHIR resource to the validation service, which returns to the results of the validation.
+
+The validator service pre-loads the MDI FHIR IG versions and other packages. The full API specification can be seen at the `Raven Demo Validator Swagger Docs <https://heat.icl.gtri.org/fhir-validator-service/fhir/docs>`_.
+
+.. image:: 
+   ../images/validator/validator_arch.png
+   :alt: Raven Validator Architecture
