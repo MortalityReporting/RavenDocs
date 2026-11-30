@@ -7,8 +7,6 @@ The Event Management feature of Raven provides functions to support testing even
 .. note::
     Event Management is not supported in the Community Edition of Raven. For more information, please see :doc:`Raven Versions and Editions <versionsEditions>`.
 
-
-
 How Events Work
 ---------------
 Events are a collection of test scenarios, which may consist of either workflow simulator modules or file uploads. Each event tracks users success as completing a workflow or uploading the requested files. Files are typically validation records, screenshots, or other documents that prove success for a given task. 
@@ -21,19 +19,37 @@ Events are a collection of test scenarios, which may consist of either workflow 
 
 For example, an event around testing a Toxicology workflow might consist of the Workflow Simulator Onboarding module as a first scenario to show basic connectivity to a server, with Raven acting as a client. In other words, a CMS Vendor would test their toxicology record ingestion with Raven in the place of a LIMS. It may then move onto the Toxicology Submission workflow module as the next test scenario, showing that the vendor can fully receive the toxicology records in the MDI FHIR IG data structures.
 
+.. note::
+    Events are specially managed on the Raven MDI FHIR Server as FHIR Questionnaire resources. Currently, new events must be built manually by developers.
 
-Setting Up New Events
----------------------
+Event Participation
+-------------------
+Registration
+~~~~~~~~~~~~
+The Event Registration page shows a list of events available for registration as well as events for which the user is already registered.
 
-Events are specially managed on the Raven MDI FHIR Server as FHIR Questionnaire resources.
-
-<!-- TODO: Complete write up on the event models -->
-
-Registering for Events
-----------------------
+To register for an event, find it in the event list and select the "Register for Event" button.
 
 .. image:: ../images/event-manager/event-manager_2026_1.png
    :alt: Raven Event Manager - Event Registration.
+
+Completing Events
+~~~~~~~~~~~~~~~~~
+Once the user is registered in one or more events, the event scenarios may be completed by going into the "Testing Events" option in the left navigation menu.
+
+.. image:: ../images/event-manager/event-manager_2026_2.png
+   :alt: Raven Event Manager - Active Events
+
+Most event scenarios use one of the workflow simulator madules depending on what is being tested at a given event.
+
+Some event scenarios require a file upload as a way to review outcomes or as simple attestation of completion by participations. For example, the participant may be asked to upload a FHIR Validation report.
+
+These scenarios provide instructions on how to complete a task or obtain documentation requested. Once ready, the user may select the "Submit Documentation" button at the bottom to open a file upload window.
+
+.. image:: ../images/event-manager/event-manager_2026_3.png
+   :alt: Raven Event Manager - Upload FHIR Validation.
+
+The user may select any number of files to upload (which may be limited by file type and size). Users should upload all relevant files at one time, previous submissions will be lost.
 
 Administering Events
 --------------------
