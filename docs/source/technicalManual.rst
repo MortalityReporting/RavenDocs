@@ -7,4 +7,5 @@ can happen often, it's highly recommended to refresh each page so that the cache
 .. toctree::
     technicalManual/mdiApi
     technicalManual/componentOverview
+    technicalManual/deployment
     technicalManual/libraries

@@ -31,7 +31,7 @@ Validate & Compare
 ------------------
 The MDI (Medicolegal Death Investigation) Validator is a web application that allows users to upload or copy-paste their MDI FHIR IG data for validation. The MDI Validator uses the HL7 FHIR validator as a core validation engine and provides a user interface (UI) wrapper that is tailored to the MDI IG.  
   
-The Comparison Tool is a connectathon supporting tool that will compare pre-validated test case MDI FHIR IG data with the user generated FHIR data. Users will want to ensure that not only their data validated but also their contents in FHIR correctly populated. The Comparison Tool will provide a compressed case view with side by-side comparison of the imported record and the correct test case record. This will let users easily hone in on individual content issues and have confidence in their process. 
+The Comparison Tool is a connectathon supporting tool that will compare pre-validated test case MDI FHIR IG data with the user generated FHIR data. Users will want to ensure that not only their data validated but also their contents in FHIR correctly populated. The Comparison Tool will provide a compressed case view with side-by-side comparison of the imported record and the correct test case record. This will let users easily hone in on individual content issues and have confidence in their process. 
  
 Case Viewer
 -----------
@@ -39,6 +39,6 @@ The Case Viewer is a UI Component which allows the browsing and viewing of Raven
   
 The Case Viewer also features a FHIR Resource Explorer, which allows users to select a field and see the underlying FHIR Resource structure containing the related data. The FHIR Resource Explorer will support JSON and XML formats, as well as a human readable “narrative view”. 
 
-Raven/Bluejay FHIR Servers
+Raven/BlueJay FHIR Servers
 --------------------------
-Raven/Bluejay FHIR server is developed to persist MDI FHIR Data and provide the data using FHIR APIs and extended operations. Raven/Bluejay FHIR server includes support for the MDI IG. 
+Raven/BlueJay FHIR server is developed to persist MDI FHIR Data and provide the data using FHIR APIs and extended operations. Raven/BlueJay FHIR server includes support for the MDI IG. 
