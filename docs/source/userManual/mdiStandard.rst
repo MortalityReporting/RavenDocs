@@ -9,27 +9,14 @@ What is *FHIR*?
 `HL7 Fast Healthcare Interoperability Resources
 (FHIR) <http://hl7.org/fhir/>`__ is a successor to HL7's earlier industry standards for healthcare messaging and data exchange, including HL7v2.x and HL7v3.x. It builds upon previous standards to produce a modern interoperability standard designed around RESTful APIs, providing more advanced exchange of healthcare records across systems.
 
-FHIR is built around the concept of “Resources”, logically distinct
-entities that typically serve as the minimum level of data granularity
-for data exchange. For example, the Patient resource represents core
-patient demographic data and serves as a focal reference for many other
-resources. Other resources include clinical concepts such as a Condition
-or an Observation (e.g., Lab Results).
+FHIR is built around the concept of “Resources”, logically distinct entities that typically serve as the minimum level of data granularity for data exchange. For example, the Patient resource represents core patient demographic data and serves as a focal reference for many other resources. Other resources include clinical concepts such as a Condition or an Observation (e.g., Lab Results).
 
-FHIR R4 (4.0.1) is the most widely adopted version of FHIR, though HL7
-has published up to version R5, with R6 in development (As of 11/30/2026).
-For a complete list of FHIR R4 Resources and their respective maturities,
-please see the `FHIR R4
-Resource List <https://hl7.org/fhir/R4/resourcelist.html>`__.
+FHIR R4 (4.0.1) is the most widely adopted version of FHIR, though HL7 has published up to version R5, with R6 in development (as of 11/30/2026). For a complete list of FHIR R4 resources and their respective maturities, please see the `FHIR R4 Resource List <https://hl7.org/fhir/R4/resourcelist.html>`__.
 
 What are *FHIR Implementation Guides*?
 --------------------------------------
 
-FHIR Implementation Guides (IGs) provide detailed instructions
-and guidance for implementing FHIR in specific healthcare settings
-or use cases. These guides outline how to use FHIR resources,
-data elements, and profiles to exchange information between systems,
-as well as best practices for API operations, security, and privacy.
+FHIR Implementation Guides (IGs) provide detailed instructions and guidance for implementing FHIR in specific healthcare settings or use cases. These guides outline how to use FHIR resources, data elements, and profiles to exchange information between systems, as well as best practices for API operations, security, and privacy.
 
 What is the *MDI FHIR IG*?
 --------------------------
@@ -38,10 +25,9 @@ The `Medicolegal Death Investigation (MDI) FHIR Implementation Guide (IG) <http:
 
 The Raven MDI Platform is an MDI FHIR IG reference implementation, which demonstrates the MDI FHIR IG for handling death records. The Raven Platform allows users to import their own data into MDI FHIR IG resources and store them on the Raven MDI FHIR Server. Users may then browse their imported records as FHIR Resources, use those records in workflow simulations, and more.
 
-The MDI FHIR IG is currently in Trial Use (version 2.0.0 - STU2 as of 11/30/2025). Further updates will be made as additional needs are identified.
+The MDI FHIR IG is currently in Trial Use (version 2.0.0 - STU2 as of 11/30/2026). Further updates will be made as additional needs are identified.
 
-For a more detailed overview of the MDI FHIR IG contents, please see the `official
-MDI Implementation Guide <http://hl7.org/fhir/us/mdi/background.html>`__.
+For a more detailed overview of the MDI FHIR IG contents, please see the `official MDI Implementation Guide <http://hl7.org/fhir/us/mdi/background.html>`__.
 
 Overview of MDI Workflows 
 -------------------------
@@ -73,7 +59,7 @@ For more information on the MDI and EDRS exchange use case, please see:
 
 Toxicology-to-MDI
 ^^^^^^^^^^^^^^^^^
-The Toxicology-to-MDI workflow covers data exchange between a forensic toxicology Laboratory Information Management System (LIMS) and an MDI Case Management System (CMS). In the MDI FHIR IG, this workflow is supported by Toxicology-to-MDI profiles. The MDI FHIR IG only defines the delivery of a toxicology lab report from a LIMS to a CMS, and does not cover the initial order request. Unlike the other use cases, this workflow relies on a FHIR message Bundle,matching traditional HL7v2 style messaging workflows more closely.
+The Toxicology-to-MDI workflow covers data exchange between a forensic toxicology Laboratory Information Management System (LIMS) and an MDI Case Management System (CMS). In the MDI FHIR IG, this workflow is supported by Toxicology-to-MDI profiles. The MDI FHIR IG only defines the delivery of a toxicology lab report from a LIMS to a CMS, and does not cover the initial order request. Unlike the other use cases, this workflow relies on a FHIR message Bundle, matching traditional HL7v2 style messaging workflows more closely.
 
 Raven users can validate Toxicology-to-MDI FHIR profiles, including complete message Bundles. Users can import data into the Raven FHIR Server and then browse it in the Raven Record Viewer, including with the FHIR Explorer. 
 
@@ -81,9 +67,9 @@ For more information on the Toxicology use case, please see: `Transmission of Fo
 
 Death Certificate Review
 ^^^^^^^^^^^^^^^^^^^^^^^^
-The Death Certificate Review profiles cover data quality improvement and cremation clearance requests. As with the MDI-and-EDRS case creation and update use case, the request for data quality improvement occurs between a CMS and a state EDRS. The cremation clearance requests (CCR), on the other hand, are submitted by the funeral director to the state EDRS. Then, the state EDRS send the CCR with the death certificate to the CMS for review. The CMS then sends the cremation clearance authorization to the state EDRS.
+The Death Certificate Review profiles cover data quality improvement and cremation clearance requests. As with the MDI-and-EDRS case creation and update use case, the request for data quality improvement occurs between a CMS and a state EDRS. The cremation clearance requests (CCR), on the other hand, are submitted by the funeral director to the state EDRS. Then, the state EDRS sends the CCR with the death certificate to the CMS for review. The CMS then sends the cremation clearance authorization to the state EDRS.
 
-The Death Certificate Review is a bidirectional workflow which also supports a response, such as updated information from the coroner/medical examiner system when improving data quality.
+The Death Certificate Review is a bidirectional workflow. It supports a response, such as updated information from the CME system, when improving data quality.
 
 The Death Certificate Review records can be browsed in the Record Viewer, including viewing the underlying FHIR resources with the FHIR Explorer for each data element. The Workflow Simulator Death Certificate Review module also allows for testing submissions.
 

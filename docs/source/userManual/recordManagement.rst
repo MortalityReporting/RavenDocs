@@ -83,8 +83,7 @@ Record Viewer
 -------------
 The Record Viewer allows the browsing and viewing of Raven FHIR Server records for the three supported MDI FHIR IG use cases. The Record Viewer provides a user-friendly form view to review data loaded on the Raven FHIR Server.
 
-The sections of the Record Viewer are organized in accordance with the design of the MDI FHIR IG to serve as an educational 
-tool to better understand the data structures.
+The sections of the Record Viewer are organized in accordance with the design of the MDI FHIR IG to serve as an educational tool to better understand the data structures.
 
 .. image:: ../images/record-viewer/case_viewer.png
    :alt: Raven Record Viewer Diagram
