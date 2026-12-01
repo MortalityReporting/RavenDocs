@@ -2,15 +2,15 @@
 
 Validation and Comparison
 =========================
-For testing support, Raven provides Validation and Document Comparison features.
+For testing support, Raven provides record validation and comparison features.
 
 MDI FHIR Validation
 -------------------
-The Raven MDI FHIR Validator feature is a wrapper for the official FHIR validation engine. It is loaded with both fully published and continuous integration build versions of the MDI FHIR IG and related FHIR IGs, including proof of concept/prototype IGs such as the Violent Death and Overdose Reporting (VDOR) IG.
+The Raven MDI FHIR Validator feature is a wrapper for the official FHIR validation engine. It is pre-loaded with both fully published and continuous integration build versions of the MDI FHIR IG and related FHIR IGs, including proof of concept/prototype IGs such as the Violent Death and Overdose Reporting (VDOR) IG.
 
 The MDI FHIR Validator is available as a standalone feature in the left navigation menu and is also embedded in features such as JSON Record Import and Testing Event Management.
 
-The MDI FHIR Validator allows users to submit a JSON or XML FHIR Resource, and validate against a specific IG version. Both FHIR Bundles and individual Resources are supported. While the official FHIR Validator interface supports this directly, the MDI FHIR Validator wrapper streamlines the process for the MDI domain and makes all relevant IGs available without users being required to manage the FHIR artifacts.
+The MDI FHIR Validator allows users to submit a JSON or XML FHIR Resource, and validate against a specific IG version. Both FHIR Bundles and individual resources are supported. While the official FHIR Validator interface supports this directly, the MDI FHIR Validator wrapper streamlines the process for the MDI domain and makes all relevant IGs available without users being required to manage the FHIR artifacts.
 
 .. image:: ../images/validator/validator_2026_1.png
    :alt: Raven Record Validator Format, IG, and Version selection.
@@ -32,12 +32,12 @@ For some testing events, the validation report may be submitted as evidence of s
 
 Record Comparison
 -----------------
-The Record Comparison Tool is a feature to compare user generated test records with pre-validated MDI FHIR IG MDI-and-EDRS Document Bundle provided in the Raven FHIR Server. (Toxicology-to-MDI and Death Certificate Review are not currently supported.)
+The Record Comparison Tool is a feature to compare user generated test records with valid MDI FHIR IG MDI-and-EDRS FHIR records provided by the Raven FHIR Server. (Toxicology-to-MDI and Death Certificate Review are not currently supported.)
 
 .. image:: ../images/comparison/comparison_2026_1.png
    :alt: Raven Record Comparison.
 
-Users participating in Test Events may be provided with a set of test cases for which they can attempt to generate MDI FHIR IG MDI-and-EDRS Bundles, and then use the comparison tool to be provided a side-by-side comparison of the known-valid versions.
+Users participating in Test Events may be provided with a set of test cases for which they will be asked to generate MDI FHIR IG MDI-and-EDRS Bundles. User generated records will then compare their those records side-by-side comparison against the known-valid versions.
 
 .. image:: ../images/comparison/comparison_2026_2.png
    :alt: Raven Record Comparison Results.
