@@ -1,6 +1,9 @@
+The DCR Message Bundle Import is available in XLSX (Excel) format. 
+You can download the `DCR XLSX template <https://github.com/MortalityReporting/mdi-import/blob/main/import-templates/DCR-Template.xlsx>`_.
+
 .. list-table::
    :header-rows: 1
-   :widths: 20 30 50
+   :widths: 20 40 50
 
    * - Sections
      - Elements

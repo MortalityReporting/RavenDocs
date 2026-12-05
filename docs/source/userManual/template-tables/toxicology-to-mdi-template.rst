@@ -1,3 +1,6 @@
+The Toxicology-to-MDI Document Bundle Import is available in XLSX (Excel) format. 
+You can download the `Toxicology-to-MDI XLSX template <https://github.com/MortalityReporting/mdi-import/blob/main/import-templates/Tox-To-MDI-Template.xlsx>`_.
+
 .. list-table::
    :header-rows: 1
    :widths: 30 30 40

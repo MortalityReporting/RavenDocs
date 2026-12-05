@@ -1,7 +1,10 @@
+The MDI-and-EDRS Document Bundle Import is available in XLSX (Excel) format. 
+You can download the `MDI-and-EDRS XLSX template <https://github.com/MortalityReporting/mdi-import/blob/main/import-templates/MDI-To-EDRS-Template.xlsx>`_.
+
 
 .. list-table::
    :header-rows: 1
-   :widths: 20 30 50
+   :widths: 20 40 50
 
    * - Sections
      - Elements

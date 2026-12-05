@@ -5,9 +5,13 @@ Raven Import XLSX/CSV Spreadsheet Definitions
 
 Please click on a section to expand it and view the schema tables.
 
-.. dropdown:: MDI-and-EDRS Document Bundle Import Template
+.. dropdown:: MDI-and-EDRS Document Bundle Import Template (XLSX)
 
    .. include:: ./template-tables/mdi-and-edrs-template.rst
+
+.. dropdown:: MDI-and-EDRS Document Bundle Import Template (CSV)
+
+   .. include:: ./template-tables/mdi-and-edrs-template-csv.rst
 
 .. dropdown:: Toxicology-to-MDI Message Bundle Import Template
 
