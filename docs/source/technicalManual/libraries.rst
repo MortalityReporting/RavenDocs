@@ -1,16 +1,18 @@
 Libraries
 =========
-Raven provides helper libraries for developers who develop MDI IG functionality in their systems. In fact, Raven
-itself is using this library in order to produce and consume the MDI IG data. The libraries are available in
-Java and .NET and are also available as an open source. Details for each library are provided below.
+In Raven, the MDI FHIR server and import functionality are implemented using the libraries listed below. 
+Developers implementing MDI IG functionality in their own systems can use Raven as a reference implementation 
+and take advantage of these libraries.
+
+The libraries are available for Java and .NET and are open source. Details about each library are provided below.
 
 MDI JavaLib
 ------------
-This Java Library is for the following FHIR Implemtation Guides (IG)
+The MDI Java Library implements the following FHIR Implemtation Guides (IG)
 
   - Medicolegal Death Investigation (MDI) FHIR IG | http://hl7.org/fhir/us/mdi/
-  - Occupational Data for Health (ODH) FHIR IG | http://hl7.org/fhir/us/odh/STU1.1/
-  - US Core FHIR IG | https://www.hl7.org/fhir/us/core/
+  - Vital Records Death Reporting (VRDR) FHIR IG profiles that MDI FHIR IG builds upon | http://hl7.org/fhir/us/vrdr/
+  - Vital Records Common Library (VRCL) FHIR IG profiles that MDI FHIR IG builds upon | https://hl7.org/fhir/us/vr-common-library/2024Jan/
 
 The model profiles are built with the annotation package and base model definitions from HAPI-FHIR (https://hapifhir.io/)
 
@@ -25,21 +27,21 @@ User can use the MDI Javalib to
 
 MDI .NET
 --------
-This .NET Library is for the following FHIR Implementation Guides (IG)
+The .NET Library implements the following FHIR Implementation Guides (IG)
 
   - Medicolegal Death Investigation (MDI) FHIR IG | http://hl7.org/fhir/us/mdi/
-  - US Public Health (US PH) FHIR IG | https://build.fhir.org/ig/HL7/fhir-us-ph-common-library-ig/
-  - US Core FHIR IG | https://www.hl7.org/fhir/us/core/
+  - Vital Records Death Reporting (VRDR) FHIR IG profiles that MDI FHIR IG builds upon | https://hl7.org/fhir/us/vrdr/STU3/index.html
+  - Vital Records Common Library (VRCL) FHIR IG profiles that MDI FHIR IG builds upon | https://hl7.org/fhir/us/vr-common-library/STU2/index.html
+  - Violent Death and Overdose Reporting (VDOR) FHIR IG | https://build.fhir.org/ig/HL7/fhir-vdor/
+  - US Core FHIR IG profiles that MDI FHIR IG builds upon | https://hl7.org/fhir/us/core/STU5.0.1/index.html
 
 All profiles are built on top of standard .NET FHIR classes (https://github.com/FirelyTeam/firely-net-sdk). 
 
-ODH, US PH, and US Core IGs are base IGs that MDI and CBS IGs are built on. Thus, only referenced 
-profiles in US PH, US Core, and ODH are implemented. The rest of the profiles will be added based on the needs.
-
-MDI .NET libraries are available for download from nuget.org. Simply search by "MDI FHIR" at the nuget manager
-in Visual Studio. If you want to download from nuget.org, then the link will be 
+MDI and VDOR FHIR IGs are fully implemented while others are partially implemented to support the MDI and VDOR IGs. 
+MDI .NET libraries are available for download from nuget.org. Simply search by "MDI FHIR" at the c# package management 
+in Visual Studio or Visual Studio Code. If you want to download from nuget.org site, the link will be 
 https://www.nuget.org/packages?q=MDI+FHIR. The result will show up as follow, and C# developers need to install
-all three of libraries, 
+all dependent packages. 
 
 .. image:: 
    ../images/mdi_in_nuget.png
